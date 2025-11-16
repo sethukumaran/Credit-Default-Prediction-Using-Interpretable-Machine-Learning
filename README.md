@@ -183,8 +183,8 @@ import xgboost as xgb
 import shap
 
 # CONFIG - EDIT PATHS HERE
-CSV_PATH = r"C:\Users\Hp\OneDrive\Desktop\credit card clients.csv"   # <- set to your CSV path
-OUTPUT_DIR = Path(r"D:\Cultus\credit_outputs")                       # <- set where you want outputs
+CSV_PATH = r"C:\Users\Hp\OneDrive\Desktop\credit card clients.csv"   
+OUTPUT_DIR = Path(r"D:\Cultus\credit_outputs")                       
 RANDOM_STATE = 42
 TEST_SIZE = 0.20
 
